@@ -188,3 +188,9 @@ SHA256SUMS.txt          最终成片、声音与封面的校验值
 **项目作者：Jed杰德哥** · [GitHub @jedliuai](https://github.com/jedliuai)
 
 </div>
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+更多我用 AI 做的工具和教程：[jedliuai.com](https://jedliuai.com/)
