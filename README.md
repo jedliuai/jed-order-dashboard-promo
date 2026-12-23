@@ -18,7 +18,7 @@
 
 ### 个人订单驾驶舱 · 开源制作工程
 
-**项目作者：Jed杰德哥**
+**项目作者：杰德Jed**
 
 <a href="https://jedliuai.github.io/jed-order-dashboard-promo/">
   <img src="deliverables/covers/cover-16x9.png" alt="广告公司要失业了？AI 一次直出宣传片 · 个人订单驾驶舱 · 项目作者：Jed杰德哥" width="100%">
@@ -185,12 +185,12 @@ SHA256SUMS.txt          最终成片、声音与封面的校验值
 
 ## [探索「个人订单驾驶舱」 →](https://github.com/jedliuai/trade-order-dashboard-demo)
 
-**项目作者：Jed杰德哥** · [GitHub @jedliuai](https://github.com/jedliuai)
+**项目作者：杰德Jed** · [GitHub @jedliuai](https://github.com/jedliuai)
 
 </div>
 
 ---
 
 <!-- jedliuai-footer -->
-由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
-更多我用 AI 做的工具和教程：[jedliuai.com](https://jedliuai.com/)
+由 **[杰德Jed](https://jedliuai.com/)**（Jed Liu）维护 · 用 AI 重构工作、生活与创作。<br />
+[全部开源项目](https://jedliuai.com/open-source/) · [GitHub](https://github.com/jedliuai) · [YouTube](https://www.youtube.com/@jedliuai)
